@@ -8739,6 +8739,15 @@
       "featured_at": "2026-11-28T20:47:54.709186+00:00",
       "run_id": "2026-11-28",
       "rank": 1
+    },
+    {
+      "node_id": "R_kgDORzBj4A",
+      "source_node_id": "R_kgDORzBj4A",
+      "full_name": "chrisryugj/kordoc",
+      "source_full_name": "chrisryugj/kordoc",
+      "featured_at": "2026-12-02T11:37:13.777616+00:00",
+      "run_id": "2026-12-02",
+      "rank": 1
     }
   ]
 }
