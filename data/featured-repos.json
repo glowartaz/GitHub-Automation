@@ -8748,6 +8748,15 @@
       "featured_at": "2026-12-02T11:37:13.777616+00:00",
       "run_id": "2026-12-02",
       "rank": 1
+    },
+    {
+      "node_id": "R_kgDOU3W4CA",
+      "source_node_id": "R_kgDOU3W4CA",
+      "full_name": "oxc-project/tsrs",
+      "source_full_name": "oxc-project/tsrs",
+      "featured_at": "2026-12-03T15:40:09.417267+00:00",
+      "run_id": "2026-12-03",
+      "rank": 1
     }
   ]
 }
