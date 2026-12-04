@@ -8757,6 +8757,96 @@
       "featured_at": "2026-12-03T15:40:09.417267+00:00",
       "run_id": "2026-12-03",
       "rank": 1
+    },
+    {
+      "node_id": "R_kgDOQfttOw",
+      "source_node_id": "R_kgDOQfttOw",
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "featured_at": "2026-12-04T21:34:19.525751+00:00",
+      "run_id": "2026-12-04",
+      "rank": 1
+    },
+    {
+      "node_id": "R_kgDOU6TELA",
+      "source_node_id": "R_kgDOU6TELA",
+      "full_name": "jiwoochris/artex-global",
+      "source_full_name": "jiwoochris/artex-global",
+      "featured_at": "2026-12-04T21:34:19.525777+00:00",
+      "run_id": "2026-12-04",
+      "rank": 2
+    },
+    {
+      "node_id": "R_kgDOUq1JCw",
+      "source_node_id": "R_kgDOUq1JCw",
+      "full_name": "flyhero/antumi",
+      "source_full_name": "flyhero/antumi",
+      "featured_at": "2026-12-04T21:34:19.525785+00:00",
+      "run_id": "2026-12-04",
+      "rank": 3
+    },
+    {
+      "node_id": "R_kgDORTG2fg",
+      "source_node_id": "R_kgDORTG2fg",
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "source_full_name": "ravindu644/Droidspaces-OSS",
+      "featured_at": "2026-12-04T21:34:19.525789+00:00",
+      "run_id": "2026-12-04",
+      "rank": 4
+    },
+    {
+      "node_id": "R_kgDOUd3aEA",
+      "source_node_id": "R_kgDOUd3aEA",
+      "full_name": "margelo/nitro-ui",
+      "source_full_name": "margelo/nitro-ui",
+      "featured_at": "2026-12-04T21:34:19.525793+00:00",
+      "run_id": "2026-12-04",
+      "rank": 5
+    },
+    {
+      "node_id": "R_kgDOUmuWLg",
+      "source_node_id": "R_kgDOUmuWLg",
+      "full_name": "Hao0321/Editkin",
+      "source_full_name": "Hao0321/Editkin",
+      "featured_at": "2026-12-04T21:34:19.525798+00:00",
+      "run_id": "2026-12-04",
+      "rank": 6
+    },
+    {
+      "node_id": "R_kgDOJNtKYA",
+      "source_node_id": "R_kgDOJNtKYA",
+      "full_name": "likec4/likec4",
+      "source_full_name": "likec4/likec4",
+      "featured_at": "2026-12-04T21:34:19.525801+00:00",
+      "run_id": "2026-12-04",
+      "rank": 7
+    },
+    {
+      "node_id": "R_kgDOHxfVZA",
+      "source_node_id": "R_kgDOHxfVZA",
+      "full_name": "Infisical/infisical",
+      "source_full_name": "Infisical/infisical",
+      "featured_at": "2026-12-04T21:34:19.525805+00:00",
+      "run_id": "2026-12-04",
+      "rank": 8
+    },
+    {
+      "node_id": "R_kgDOHQtwpw",
+      "source_node_id": "R_kgDOHQtwpw",
+      "full_name": "pmndrs/react-three-rapier",
+      "source_full_name": "pmndrs/react-three-rapier",
+      "featured_at": "2026-12-04T21:34:19.525809+00:00",
+      "run_id": "2026-12-04",
+      "rank": 9
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkzODA4MjAyNTI=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkzODA4MjAyNTI=",
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "source_full_name": "Universidade-Livre/ciencia-da-computacao",
+      "featured_at": "2026-12-04T21:34:19.525813+00:00",
+      "run_id": "2026-12-04",
+      "rank": 10
     }
   ]
 }
