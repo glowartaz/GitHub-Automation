@@ -8847,6 +8847,96 @@
       "featured_at": "2026-12-04T21:34:19.525813+00:00",
       "run_id": "2026-12-04",
       "rank": 10
+    },
+    {
+      "node_id": "R_kgDOUpvcvQ",
+      "source_node_id": "R_kgDOUpvcvQ",
+      "full_name": "Niko1221/Strata",
+      "source_full_name": "Niko1221/Strata",
+      "featured_at": "2026-12-05T21:16:09.905834+00:00",
+      "run_id": "2026-12-05",
+      "rank": 1
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxMTgxOTI3",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkxMTgxOTI3",
+      "full_name": "bitcoin/bitcoin",
+      "source_full_name": "bitcoin/bitcoin",
+      "featured_at": "2026-12-05T21:16:09.905861+00:00",
+      "run_id": "2026-12-05",
+      "rank": 2
+    },
+    {
+      "node_id": "R_kgDORgZXsw",
+      "source_node_id": "R_kgDORgZXsw",
+      "full_name": "karpathy/autoresearch",
+      "source_full_name": "karpathy/autoresearch",
+      "featured_at": "2026-12-05T21:16:09.905869+00:00",
+      "run_id": "2026-12-05",
+      "rank": 3
+    },
+    {
+      "node_id": "R_kgDOUZDaWQ",
+      "source_node_id": "R_kgDOUZDaWQ",
+      "full_name": "Jakeschincariol/instagram-agent-skill",
+      "source_full_name": "Jakeschincariol/instagram-agent-skill",
+      "featured_at": "2026-12-05T21:16:09.905874+00:00",
+      "run_id": "2026-12-05",
+      "rank": 4
+    },
+    {
+      "node_id": "R_kgDOSEZTlQ",
+      "source_node_id": "R_kgDOSEZTlQ",
+      "full_name": "ArnasDon/wacrm",
+      "source_full_name": "ArnasDon/wacrm",
+      "featured_at": "2026-12-05T21:16:09.905878+00:00",
+      "run_id": "2026-12-05",
+      "rank": 5
+    },
+    {
+      "node_id": "R_kgDOOycyUw",
+      "source_node_id": "R_kgDOOycyUw",
+      "full_name": "donutbrowser/donutbrowser",
+      "source_full_name": "donutbrowser/donutbrowser",
+      "featured_at": "2026-12-05T21:16:09.905882+00:00",
+      "run_id": "2026-12-05",
+      "rank": 6
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxODc0MDM2OTk=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkxODc0MDM2OTk=",
+      "full_name": "FiloSottile/age",
+      "source_full_name": "FiloSottile/age",
+      "featured_at": "2026-12-05T21:16:09.905886+00:00",
+      "run_id": "2026-12-05",
+      "rank": 7
+    },
+    {
+      "node_id": "R_kgDOItCHFQ",
+      "source_node_id": "R_kgDOItCHFQ",
+      "full_name": "m14r41/PentestingEverything",
+      "source_full_name": "m14r41/PentestingEverything",
+      "featured_at": "2026-12-05T21:16:09.905890+00:00",
+      "run_id": "2026-12-05",
+      "rank": 8
+    },
+    {
+      "node_id": "R_kgDORRxTZA",
+      "source_node_id": "R_kgDORRxTZA",
+      "full_name": "nicobailon/visual-explainer",
+      "source_full_name": "nicobailon/visual-explainer",
+      "featured_at": "2026-12-05T21:16:09.905894+00:00",
+      "run_id": "2026-12-05",
+      "rank": 9
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk0MjQwODgwNA==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk0MjQwODgwNA==",
+      "full_name": "traefik/traefik",
+      "source_full_name": "traefik/traefik",
+      "featured_at": "2026-12-05T21:16:09.905898+00:00",
+      "run_id": "2026-12-05",
+      "rank": 10
     }
   ]
 }
