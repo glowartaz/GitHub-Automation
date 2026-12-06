@@ -8937,6 +8937,96 @@
       "featured_at": "2026-12-05T21:16:09.905898+00:00",
       "run_id": "2026-12-05",
       "rank": 10
+    },
+    {
+      "node_id": "R_kgDOTcgS0w",
+      "source_node_id": "R_kgDOTcgS0w",
+      "full_name": "RinDig/icm-architect",
+      "source_full_name": "RinDig/icm-architect",
+      "featured_at": "2026-12-06T21:13:48.480418+00:00",
+      "run_id": "2026-12-06",
+      "rank": 1
+    },
+    {
+      "node_id": "R_kgDOPYl8cQ",
+      "source_node_id": "R_kgDOPYl8cQ",
+      "full_name": "figma/mcp-server-guide",
+      "source_full_name": "figma/mcp-server-guide",
+      "featured_at": "2026-12-06T21:13:48.480444+00:00",
+      "run_id": "2026-12-06",
+      "rank": 2
+    },
+    {
+      "node_id": "R_kgDORnOeDA",
+      "source_node_id": "R_kgDORnOeDA",
+      "full_name": "jackwener/OpenCLI",
+      "source_full_name": "jackwener/OpenCLI",
+      "featured_at": "2026-12-06T21:13:48.480451+00:00",
+      "run_id": "2026-12-06",
+      "rank": 3
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxODI1MDI4NTA=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkxODI1MDI4NTA=",
+      "full_name": "GopeedLab/gopeed",
+      "source_full_name": "GopeedLab/gopeed",
+      "featured_at": "2026-12-06T21:13:48.480456+00:00",
+      "run_id": "2026-12-06",
+      "rank": 4
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyMTMzMTA5MA==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyMTMzMTA5MA==",
+      "full_name": "4ian/GDevelop",
+      "source_full_name": "4ian/GDevelop",
+      "featured_at": "2026-12-06T21:13:48.480461+00:00",
+      "run_id": "2026-12-06",
+      "rank": 5
+    },
+    {
+      "node_id": "R_kgDOQA6eig",
+      "source_node_id": "R_kgDOQA6eig",
+      "full_name": "nickrunning/wechat-selkies",
+      "source_full_name": "nickrunning/wechat-selkies",
+      "featured_at": "2026-12-06T21:13:48.480465+00:00",
+      "run_id": "2026-12-06",
+      "rank": 6
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk4NTg5NDQ2MQ==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk4NTg5NDQ2MQ==",
+      "full_name": "inventree/InvenTree",
+      "source_full_name": "inventree/InvenTree",
+      "featured_at": "2026-12-06T21:13:48.480470+00:00",
+      "run_id": "2026-12-06",
+      "rank": 7
+    },
+    {
+      "node_id": "R_kgDOOc9jOg",
+      "source_node_id": "R_kgDOOc9jOg",
+      "full_name": "dataease/SQLBot",
+      "source_full_name": "dataease/SQLBot",
+      "featured_at": "2026-12-06T21:13:48.480474+00:00",
+      "run_id": "2026-12-06",
+      "rank": 8
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk1MzYzMjE0MA==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk1MzYzMjE0MA==",
+      "full_name": "micro-editor/micro",
+      "source_full_name": "micro-editor/micro",
+      "featured_at": "2026-12-06T21:13:48.480478+00:00",
+      "run_id": "2026-12-06",
+      "rank": 9
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxMTA2MTc3Mw==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkxMTA2MTc3Mw==",
+      "full_name": "eslint/eslint",
+      "source_full_name": "eslint/eslint",
+      "featured_at": "2026-12-06T21:13:48.480482+00:00",
+      "run_id": "2026-12-06",
+      "rank": 10
     }
   ]
 }
