@@ -9027,6 +9027,96 @@
       "featured_at": "2026-12-06T21:13:48.480482+00:00",
       "run_id": "2026-12-06",
       "rank": 10
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyODY5OTQ3MQ==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyODY5OTQ3MQ==",
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "source_full_name": "lukasz-madon/awesome-remote-job",
+      "featured_at": "2026-12-08T02:55:32.023116+00:00",
+      "run_id": "2026-12-08",
+      "rank": 1
+    },
+    {
+      "node_id": "R_kgDOU-vzGQ",
+      "source_node_id": "R_kgDOU-vzGQ",
+      "full_name": "jesdga95/basalt",
+      "source_full_name": "jesdga95/basalt",
+      "featured_at": "2026-12-08T02:55:32.023145+00:00",
+      "run_id": "2026-12-08",
+      "rank": 2
+    },
+    {
+      "node_id": "R_kgDOIkq04Q",
+      "source_node_id": "R_kgDOIkq04Q",
+      "full_name": "langbot-app/LangBot",
+      "source_full_name": "langbot-app/LangBot",
+      "featured_at": "2026-12-08T02:55:32.023153+00:00",
+      "run_id": "2026-12-08",
+      "rank": 3
+    },
+    {
+      "node_id": "R_kgDOUMj_ig",
+      "source_node_id": "R_kgDOUMj_ig",
+      "full_name": "flectar/mail",
+      "source_full_name": "flectar/mail",
+      "featured_at": "2026-12-08T02:55:32.023160+00:00",
+      "run_id": "2026-12-08",
+      "rank": 4
+    },
+    {
+      "node_id": "R_kgDOU1UDDw",
+      "source_node_id": "R_kgDOU1UDDw",
+      "full_name": "storytold/photocraft",
+      "source_full_name": "storytold/photocraft",
+      "featured_at": "2026-12-08T02:55:32.023165+00:00",
+      "run_id": "2026-12-08",
+      "rank": 5
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyMTU0MDc1OQ==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyMTU0MDc1OQ==",
+      "full_name": "avelino/awesome-go",
+      "source_full_name": "avelino/awesome-go",
+      "featured_at": "2026-12-08T02:55:32.023170+00:00",
+      "run_id": "2026-12-08",
+      "rank": 6
+    },
+    {
+      "node_id": "R_kgDOUfXmpg",
+      "source_node_id": "R_kgDOUfXmpg",
+      "full_name": "jaredpalmer/kev",
+      "source_full_name": "jaredpalmer/kev",
+      "featured_at": "2026-12-08T02:55:32.023175+00:00",
+      "run_id": "2026-12-08",
+      "rank": 7
+    },
+    {
+      "node_id": "R_kgDOSYyvBQ",
+      "source_node_id": "R_kgDOSYyvBQ",
+      "full_name": "ffroliva/gflow-cli",
+      "source_full_name": "ffroliva/gflow-cli",
+      "featured_at": "2026-12-08T02:55:32.023180+00:00",
+      "run_id": "2026-12-08",
+      "rank": 8
+    },
+    {
+      "node_id": "R_kgDOLmXsJQ",
+      "source_node_id": "R_kgDOLmXsJQ",
+      "full_name": "microsoft/graphrag",
+      "source_full_name": "microsoft/graphrag",
+      "featured_at": "2026-12-08T02:55:32.023184+00:00",
+      "run_id": "2026-12-08",
+      "rank": 9
+    },
+    {
+      "node_id": "R_kgDOR_TBxQ",
+      "source_node_id": "R_kgDOR_TBxQ",
+      "full_name": "google-labs-code/design.md",
+      "source_full_name": "google-labs-code/design.md",
+      "featured_at": "2026-12-08T02:55:32.023189+00:00",
+      "run_id": "2026-12-08",
+      "rank": 10
     }
   ]
 }
