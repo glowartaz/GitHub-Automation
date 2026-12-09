@@ -9117,6 +9117,96 @@
       "featured_at": "2026-12-08T02:55:32.023189+00:00",
       "run_id": "2026-12-08",
       "rank": 10
+    },
+    {
+      "node_id": "R_kgDOQ536sA",
+      "source_node_id": "R_kgDOQ536sA",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "source_full_name": "sickn33/agentic-awesome-skills",
+      "featured_at": "2026-12-09T00:02:43.035880+00:00",
+      "run_id": "2026-12-08",
+      "rank": 1
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk1MDc3NzU=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk1MDc3NzU=",
+      "full_name": "elastic/elasticsearch",
+      "source_full_name": "elastic/elasticsearch",
+      "featured_at": "2026-12-09T00:02:43.035902+00:00",
+      "run_id": "2026-12-08",
+      "rank": 2
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk0MzcyMzE2MQ==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk0MzcyMzE2MQ==",
+      "full_name": "helm/helm",
+      "source_full_name": "helm/helm",
+      "featured_at": "2026-12-09T00:02:43.035910+00:00",
+      "run_id": "2026-12-08",
+      "rank": 3
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyNTg0NjkxMDA=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyNTg0NjkxMDA=",
+      "full_name": "fluxcd/flux2",
+      "source_full_name": "fluxcd/flux2",
+      "featured_at": "2026-12-09T00:02:43.035916+00:00",
+      "run_id": "2026-12-08",
+      "rank": 4
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyNjMzNzMyMg==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyNjMzNzMyMg==",
+      "full_name": "rancher/rancher",
+      "source_full_name": "rancher/rancher",
+      "featured_at": "2026-12-09T00:02:43.035921+00:00",
+      "run_id": "2026-12-08",
+      "rank": 5
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk2Nzc2ODMyNQ==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk2Nzc2ODMyNQ==",
+      "full_name": "zeux/meshoptimizer",
+      "source_full_name": "zeux/meshoptimizer",
+      "featured_at": "2026-12-09T00:02:43.035925+00:00",
+      "run_id": "2026-12-08",
+      "rank": 6
+    },
+    {
+      "node_id": "R_kgDOMVwZRw",
+      "source_node_id": "R_kgDOMVwZRw",
+      "full_name": "yamadashy/repomix",
+      "source_full_name": "yamadashy/repomix",
+      "featured_at": "2026-12-09T00:02:43.035930+00:00",
+      "run_id": "2026-12-08",
+      "rank": 7
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkxMjk3MTc3MTc=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkxMjk3MTc3MTc=",
+      "full_name": "grafana/loki",
+      "source_full_name": "grafana/loki",
+      "featured_at": "2026-12-09T00:02:43.035934+00:00",
+      "run_id": "2026-12-08",
+      "rank": 8
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyMDc2NDUwODM=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyMDc2NDUwODM=",
+      "full_name": "TanStack/query",
+      "source_full_name": "TanStack/query",
+      "featured_at": "2026-12-09T00:02:43.035938+00:00",
+      "run_id": "2026-12-08",
+      "rank": 9
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk3OTE2MjY4Mg==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk3OTE2MjY4Mg==",
+      "full_name": "laurent22/joplin",
+      "source_full_name": "laurent22/joplin",
+      "featured_at": "2026-12-09T00:02:43.035943+00:00",
+      "run_id": "2026-12-08",
+      "rank": 10
     }
   ]
 }
