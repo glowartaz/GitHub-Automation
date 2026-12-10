@@ -9207,6 +9207,96 @@
       "featured_at": "2026-12-09T00:02:43.035943+00:00",
       "run_id": "2026-12-08",
       "rank": 10
+    },
+    {
+      "node_id": "R_kgDOUEedyA",
+      "source_node_id": "R_kgDOUEedyA",
+      "full_name": "monid-ai/monid",
+      "source_full_name": "monid-ai/monid",
+      "featured_at": "2026-12-10T04:04:43.155319+00:00",
+      "run_id": "2026-12-10",
+      "rank": 1
+    },
+    {
+      "node_id": "R_kgDONOEp0g",
+      "source_node_id": "R_kgDONOEp0g",
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "source_full_name": "XiaomingX/ai-money-maker-handbook",
+      "featured_at": "2026-12-10T04:04:43.155342+00:00",
+      "run_id": "2026-12-10",
+      "rank": 2
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnk3NTEwNDEyMw==",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnk3NTEwNDEyMw==",
+      "full_name": "prettier/prettier",
+      "source_full_name": "prettier/prettier",
+      "featured_at": "2026-12-10T04:04:43.155349+00:00",
+      "run_id": "2026-12-10",
+      "rank": 3
+    },
+    {
+      "node_id": "R_kgDOUbVYaA",
+      "source_node_id": "R_kgDOUbVYaA",
+      "full_name": "agentvivekkumar/dontbemichael",
+      "source_full_name": "agentvivekkumar/dontbemichael",
+      "featured_at": "2026-12-10T04:04:43.155354+00:00",
+      "run_id": "2026-12-10",
+      "rank": 4
+    },
+    {
+      "node_id": "R_kgDOTnwX1A",
+      "source_node_id": "R_kgDOTnwX1A",
+      "full_name": "GeorgeXie2333/usque-app",
+      "source_full_name": "GeorgeXie2333/usque-app",
+      "featured_at": "2026-12-10T04:04:43.155358+00:00",
+      "run_id": "2026-12-10",
+      "rank": 5
+    },
+    {
+      "node_id": "R_kgDOTiEW7A",
+      "source_node_id": "R_kgDOTiEW7A",
+      "full_name": "BytePioneer-AI/codex-host",
+      "source_full_name": "BytePioneer-AI/codex-host",
+      "featured_at": "2026-12-10T04:04:43.155361+00:00",
+      "run_id": "2026-12-10",
+      "rank": 6
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkzODQyMTk5OTA=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkzODQyMTk5OTA=",
+      "full_name": "warpdotdev/warp",
+      "source_full_name": "warpdotdev/warp",
+      "featured_at": "2026-12-10T04:04:43.155365+00:00",
+      "run_id": "2026-12-10",
+      "rank": 7
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyNjExMjQwNDU=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyNjExMjQwNDU=",
+      "full_name": "slint-ui/slint",
+      "source_full_name": "slint-ui/slint",
+      "featured_at": "2026-12-10T04:04:43.155368+00:00",
+      "run_id": "2026-12-10",
+      "rank": 8
+    },
+    {
+      "node_id": "R_kgDOU6n8IA",
+      "source_node_id": "R_kgDOU6n8IA",
+      "full_name": "AienTech/dossier",
+      "source_full_name": "AienTech/dossier",
+      "featured_at": "2026-12-10T04:04:43.155372+00:00",
+      "run_id": "2026-12-10",
+      "rank": 9
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkzMTE1MjU3OTg=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkzMTE1MjU3OTg=",
+      "full_name": "microsoft/Web-Dev-For-Beginners",
+      "source_full_name": "microsoft/Web-Dev-For-Beginners",
+      "featured_at": "2026-12-10T04:04:43.155375+00:00",
+      "run_id": "2026-12-10",
+      "rank": 10
     }
   ]
 }
