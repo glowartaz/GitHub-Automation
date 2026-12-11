@@ -9297,6 +9297,96 @@
       "featured_at": "2026-12-10T04:04:43.155375+00:00",
       "run_id": "2026-12-10",
       "rank": 10
+    },
+    {
+      "node_id": "R_kgDOHiJ8Yg",
+      "source_node_id": "R_kgDOHiJ8Yg",
+      "full_name": "zed-industries/gpui",
+      "source_full_name": "zed-industries/gpui",
+      "featured_at": "2026-12-11T06:30:52.256566+00:00",
+      "run_id": "2026-12-11",
+      "rank": 1
+    },
+    {
+      "node_id": "R_kgDOSt4eIQ",
+      "source_node_id": "R_kgDOSt4eIQ",
+      "full_name": "MiniMax-AI/minimax-code",
+      "source_full_name": "MiniMax-AI/minimax-code",
+      "featured_at": "2026-12-11T06:30:52.256591+00:00",
+      "run_id": "2026-12-11",
+      "rank": 2
+    },
+    {
+      "node_id": "R_kgDOUtDQyg",
+      "source_node_id": "R_kgDOUtDQyg",
+      "full_name": "egoist/mygo",
+      "source_full_name": "egoist/mygo",
+      "featured_at": "2026-12-11T06:30:52.256602+00:00",
+      "run_id": "2026-12-11",
+      "rank": 3
+    },
+    {
+      "node_id": "R_kgDOL1E4iA",
+      "source_node_id": "R_kgDOL1E4iA",
+      "full_name": "bex-co/bex",
+      "source_full_name": "bex-co/bex",
+      "featured_at": "2026-12-11T06:30:52.256609+00:00",
+      "run_id": "2026-12-11",
+      "rank": 4
+    },
+    {
+      "node_id": "R_kgDOS6HPAw",
+      "source_node_id": "R_kgDOS6HPAw",
+      "full_name": "majidmanzarpour/threejs-game-skills",
+      "source_full_name": "majidmanzarpour/threejs-game-skills",
+      "featured_at": "2026-12-11T06:30:52.256616+00:00",
+      "run_id": "2026-12-11",
+      "rank": 5
+    },
+    {
+      "node_id": "R_kgDOSOJLZQ",
+      "source_node_id": "R_kgDOSOJLZQ",
+      "full_name": "weave-os/router",
+      "source_full_name": "weave-os/router",
+      "featured_at": "2026-12-11T06:30:52.256623+00:00",
+      "run_id": "2026-12-11",
+      "rank": 6
+    },
+    {
+      "node_id": "R_kgDOR610vA",
+      "source_node_id": "R_kgDOR610vA",
+      "full_name": "Ar9av/obsidian-wiki",
+      "source_full_name": "Ar9av/obsidian-wiki",
+      "featured_at": "2026-12-11T06:30:52.256629+00:00",
+      "run_id": "2026-12-11",
+      "rank": 7
+    },
+    {
+      "node_id": "R_kgDOURnK1g",
+      "source_node_id": "R_kgDOURnK1g",
+      "full_name": "rorygallagher2024/glasshouse",
+      "source_full_name": "rorygallagher2024/glasshouse",
+      "featured_at": "2026-12-11T06:30:52.256635+00:00",
+      "run_id": "2026-12-11",
+      "rank": 8
+    },
+    {
+      "node_id": "MDEwOlJlcG9zaXRvcnkyNTMwNDQyMjg=",
+      "source_node_id": "MDEwOlJlcG9zaXRvcnkyNTMwNDQyMjg=",
+      "full_name": "projectdiscovery/nuclei-templates",
+      "source_full_name": "projectdiscovery/nuclei-templates",
+      "featured_at": "2026-12-11T06:30:52.256641+00:00",
+      "run_id": "2026-12-11",
+      "rank": 9
+    },
+    {
+      "node_id": "R_kgDOGiE5WA",
+      "source_node_id": "R_kgDOGiE5WA",
+      "full_name": "honojs/hono",
+      "source_full_name": "honojs/hono",
+      "featured_at": "2026-12-11T06:30:52.256646+00:00",
+      "run_id": "2026-12-11",
+      "rank": 10
     }
   ]
 }
